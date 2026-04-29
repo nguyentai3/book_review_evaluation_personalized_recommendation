@@ -1,0 +1,48 @@
+{
+  "name": "book-review-backend",
+  "version": "1.0.0",
+  "description": "Backend API for online bookstore with personalized recommendation system (TF-IDF + Collaborative Filtering)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "start:dev": "nodemon index.js",
+    "create-admin": "node scripts/create-admin.js",
+    "seed-books": "node scripts/seed-books.js",
+    "seed-orders": "node scripts/seed-orders.js",
+    "seed:test-users": "node scripts/create-test-users.js",
+    "seed:hybrid-demo": "node scripts/seed-hybrid-demo-users.js",
+    "seed-all": "npm run seed-books && npm run seed-orders",
+    "smoke:critical": "node scripts/smoke-critical-flows.js",
+    "check:recommender": "node scripts/check-recommender.js",
+    "reset-admin": "node scripts/reset-admin-password.js",
+    "migrate": "node scripts/migrate.js",
+    "rollback:book-old-price": "node scripts/rollback-book-old-price.js"
+  },
+  "keywords": ["bookstore", "recommendation", "tf-idf", "collaborative-filtering", "express"],
+  "author": "Nguyen Tan Tai (UWE: 25066008 / IU: ITITWE19023)",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cloudinary": "^2.9.0",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
+    "mysql2": "^3.11.3",
+    "socket.io": "^4.8.3",
+    "vnpay": "^2.4.4",
+    "xss": "^1.0.15"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
